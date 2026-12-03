@@ -1,0 +1,111 @@
+{
+  "recordType": "attempt-record",
+  "schemaVersion": "1.0.0",
+  "license": "CC0-1.0",
+  "assetId": "halberd-line-cruiser",
+  "project": "spacer-broadside",
+  "producer": {
+    "kind": "formseed3d",
+    "buildVersion": "0.2.0+codex.20261201221014"
+  },
+  "job": {
+    "jobId": "89639fd0-d6a7-4072-b58d-7e945340b99c",
+    "revision": 6,
+    "checkpointSha256": "ba367c254af6a529d990de8468519fce51ddba216144dcf54b1c22e71ae3742f"
+  },
+  "gate": "blockout-review",
+  "evidence": {
+    "renderHash": "21cd779d935f959a6b907d6a11d22a6c0023d126e5beaa59aef44fab4520c366",
+    "dimensionReportHash": "333afd03f6f46dfaa65100cd6204f99d3921789b363fa539527dd60d4fc2c291",
+    "labeledSheet": {
+      "path": "halberd-line-cruiser-r6.png",
+      "sha256": "1e1a886136b60968c79bdfbf88576edf00550e4622de78be2e86368746027ecf",
+      "bytes": 10775235
+    },
+    "files": [
+      {
+        "path": "renders/source-review/bow-quarter.png",
+        "sha256": "c4fd7637777680b73dc0e8242d678e33bae509247a63371d661716cabd5fc63f",
+        "bytes": 957352
+      },
+      {
+        "path": "renders/source-review/port-profile.png",
+        "sha256": "76d49570387b406e37bfaa28621a09e647a2db13edda491d7a6b9dc4654d7761",
+        "bytes": 948823
+      },
+      {
+        "path": "renders/source-review/plan.png",
+        "sha256": "44ef5deef53efd7150bc07266eec26d405f5cd8ceef6319da4875bfd0cba4c7c",
+        "bytes": 968183
+      },
+      {
+        "path": "renders/source-review/bow-on.png",
+        "sha256": "851e2b0cea0092b10442aff43f3cbe02a3213cc11398448012bcc744177e683d",
+        "bytes": 932240
+      },
+      {
+        "path": "renders/source-review/stern-quarter.png",
+        "sha256": "f1307b5f153480813e47dc673cba354eebc21209a5a37190922d4ec37349bce7",
+        "bytes": 954995
+      },
+      {
+        "path": "renders/source-review/ventral.png",
+        "sha256": "139e7738626c51593ba967f337fd9b5bea72fd1efc6a4c53f87da30508d71bbc",
+        "bytes": 970983
+      },
+      {
+        "path": "renders/facing-groups/bow-quarter.png",
+        "sha256": "63578fffe6d5d24c73c7c7b0044ed3db319d477222a46660c262be641a21af2d",
+        "bytes": 957352
+      },
+      {
+        "path": "renders/facing-groups/stern-quarter-low.png",
+        "sha256": "dd0ec39b0b828b2d37ac8aa4e57ea9bb68ce6a46509fbb3972c799d5419bbe2b",
+        "bytes": 952113
+      },
+      {
+        "path": "renders/battle-camera/chase-200m.png",
+        "sha256": "c4ec005fbde3cda9005a183333cbb83d676b09bfe54122849ca98b392ed91697",
+        "bytes": 536810
+      },
+      {
+        "path": "renders/battle-camera/abeam-600m.png",
+        "sha256": "deff1fa7c81b1cd880d5e9f8adbd30007770700e57ab6483d09f82bf42139789",
+        "bytes": 537766
+      },
+      {
+        "path": "renders/battle-camera/bow-1500m.png",
+        "sha256": "003278ec475814a1c1c23caa6e3a7cc0ba3789ae62e465a0bd7daf619513f0e8",
+        "bytes": 539253
+      },
+      {
+        "path": "renders/contact-sheet.png",
+        "sha256": "28bf223dc7e7badeb13dd0815db32c821918f28491a15a1ecf6842e5b447c31d",
+        "bytes": 9267834
+      },
+      {
+        "path": "halberd-line-cruiser-r6.png",
+        "sha256": "1e1a886136b60968c79bdfbf88576edf00550e4622de78be2e86368746027ecf",
+        "bytes": 10775235
+      }
+    ]
+  },
+  "inputs": {
+    "briefSha256": "2c8d6a603216761c91b176b165be685c83c49ed44cfb4234f68be3d61c62b190",
+    "dimensionSpecificationSha256": "9ed716fa1cd03c8847fb17d13d4df5cafafac1c58ffd08dc346dab8567e343d5",
+    "references": []
+  },
+  "outcome": {
+    "status": "rejected",
+    "decidedBy": "George Le",
+    "decidedAt": "2026-12-03T20:26:25.386Z",
+    "quote": "I request corrections on r6. Keep the verified mounts and stations. Make the two banks read at 600 m and distinguish the Halberd Line Cruiser from the Bulwark in the underside and 1,500 m bow views. Stop at the next blockout review."
+  },
+  "notes": [
+    "Corrections requested at the clean r6 blockout gate. Decision timestamp records archival entry. Approved r0 reference packet and verified r6 mount stations carry forward."
+  ],
+  "authority": {
+    "approvalGranted": false,
+    "notice": "An attempt record archives review evidence. It never grants or implies human, source, production, promotion, integration, or game-readiness approval."
+  }
+}
