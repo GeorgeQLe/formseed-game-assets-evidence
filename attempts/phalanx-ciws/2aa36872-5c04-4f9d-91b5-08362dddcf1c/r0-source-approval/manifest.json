@@ -1,0 +1,102 @@
+{
+  "recordType": "attempt-record",
+  "schemaVersion": "1.0.0",
+  "license": "CC0-1.0",
+  "assetId": "phalanx-ciws",
+  "project": "chance-of-missiles",
+  "producer": {
+    "kind": "formseed3d",
+    "buildVersion": "0.2.0+codex.20261210191531"
+  },
+  "job": {
+    "jobId": "2aa36872-5c04-4f9d-91b5-08362dddcf1c",
+    "revision": 0,
+    "checkpointSha256": "2a5ccc992a0d2396c2a089918d1ac6b774106ffd119a49fdd3252a8364970a82"
+  },
+  "gate": "source-approval",
+  "evidence": {
+    "renderHash": "ea4ebd5310cd71704e09a982c3cd847b6d16a33ff3e1d05a3eff46760bbfa048",
+    "labeledSheet": {
+      "path": "review/confirmed.png",
+      "sha256": "efd7447725a0a96cea74873b9146f7e314ab839a7b651a261c01d7c7951e9da6",
+      "bytes": 186007
+    },
+    "files": [
+      {
+        "path": "approval/human-source-approval.json",
+        "sha256": "c9871f1d4a878d87919e6f99bfe45e45f954ad1148774f65bd5062c1f6145bc4",
+        "bytes": 570
+      },
+      {
+        "path": "approval/source-completion.json",
+        "sha256": "6327bee906b7600f1b8204263419e34ae66713eeb715d50ec94979a77f89055d",
+        "bytes": 293
+      },
+      {
+        "path": "source/approved.blend",
+        "sha256": "2a5ccc992a0d2396c2a089918d1ac6b774106ffd119a49fdd3252a8364970a82",
+        "bytes": 149800
+      },
+      {
+        "path": "source/review.glb",
+        "sha256": "8fc0252b803217365eb89de032311a1dd774d7496c3cbe1554504ff6229fa82b",
+        "bytes": 134640
+      },
+      {
+        "path": "production/renders/revision-0/production/run-bm4S2a/pass-2/static-exterior/forward-quarter.png",
+        "sha256": "f45ea618f87a3fe26af77f5640eb090fc0a3b23c61c7ed618b1401bb9676b395",
+        "bytes": 94430
+      },
+      {
+        "path": "production/renders/revision-0/production/run-bm4S2a/pass-2/static-exterior/opposite-quarter.png",
+        "sha256": "923b02083c1f58ab8c105b516bbe0006fa391e4dcfb035f4a9f0679b899aec6b",
+        "bytes": 93688
+      },
+      {
+        "path": "production/checkpoints/revision-0.blend",
+        "sha256": "2a5ccc992a0d2396c2a089918d1ac6b774106ffd119a49fdd3252a8364970a82",
+        "bytes": 149800
+      },
+      {
+        "path": "production/revision-0/source/phalanx-ciws.glb",
+        "sha256": "8fc0252b803217365eb89de032311a1dd774d7496c3cbe1554504ff6229fa82b",
+        "bytes": 134640
+      },
+      {
+        "path": "review/confirmed.png",
+        "sha256": "efd7447725a0a96cea74873b9146f7e314ab839a7b651a261c01d7c7951e9da6",
+        "bytes": 186007
+      }
+    ]
+  },
+  "inputs": {
+    "references": [
+      {
+        "uri": "https://www.dvidshub.net/image/6136487/uss-mustin-conducts-live-fire-exercise",
+        "sha256": "d784843f25378c0bfcd7cd2687d6860724202cb301ed93473903a9cfef37c2f2",
+        "author": "Cody Beam, U.S. Navy",
+        "license": "DVIDS public-domain notice",
+        "role": "Exterior styling reference"
+      },
+      {
+        "uri": "https://commons.wikimedia.org/wiki/File:Phalanx_CIWS_ammunition_feed_detail.jpg",
+        "sha256": "6a0993ed1508fd83b814b82090bca10a941d8d920fdc0a93a943d7db889b6348",
+        "author": "Peripitus",
+        "license": "CC BY-SA 3.0",
+        "role": "Supplemental exterior styling reference"
+      }
+    ]
+  },
+  "outcome": {
+    "status": "approved",
+    "approvedBy": "George Le",
+    "decidedAt": "2026-12-10T20:04:42.427Z"
+  },
+  "notes": [
+    "CC0 static exterior game-art model for the forward station."
+  ],
+  "authority": {
+    "approvalGranted": false,
+    "notice": "An attempt record archives review evidence. It never grants or implies human, source, production, promotion, integration, or game-readiness approval."
+  }
+}
