@@ -1,0 +1,110 @@
+{
+  "recordType": "attempt-record",
+  "schemaVersion": "1.0.0",
+  "license": "CC0-1.0",
+  "assetId": "searam-ciws",
+  "project": "chance-of-missiles",
+  "producer": {
+    "kind": "formseed3d",
+    "buildVersion": "0.2.0+codex.20261210191531"
+  },
+  "job": {
+    "jobId": "152d3143-19d2-4da3-bb39-c1774150c975",
+    "revision": 0,
+    "checkpointSha256": "647b9131c428a50ae5256ac15ac314ae0011a77ffe8b2a5f5f94704b431e5bca"
+  },
+  "gate": "source-approval",
+  "evidence": {
+    "renderHash": "37c7bdc0287b6e899b395d5d658bf5b0ef7248d8aff6fd4623122b1e828a434c",
+    "dimensionReportHash": "4515727c5b0a3813eda4c952caf827a0eaf2363bf86aeda4333c19fcea596db1",
+    "labeledSheet": {
+      "path": "review/confirmed.png",
+      "sha256": "3c27205176f92779f5ab0f47f64b3845fe0b4e540a1d52bc3fd07b232020dd3f",
+      "bytes": 104774
+    },
+    "files": [
+      {
+        "path": "approval/human-source-approval.json",
+        "sha256": "c41159b5912a7263efd82a23d81e2d4ad39d389ac2d72fa8f917bf8ca39fb5e6",
+        "bytes": 896
+      },
+      {
+        "path": "approval/source-completion.json",
+        "sha256": "bf5f76d20beb34ffd7c0f819f100962495ece5506a0a7ee1aa4a0b1acd1c4db6",
+        "bytes": 291
+      },
+      {
+        "path": "source/approved.blend",
+        "sha256": "64a074514882ddc0883f27e03506313e7ffd0487f2d57e68668c4989e808c5af",
+        "bytes": 590420
+      },
+      {
+        "path": "source/review.glb",
+        "sha256": "1a747402180ec1431be1f438be2179866a9a8bad1cf66472b76dc5773d30e36d",
+        "bytes": 870184
+      },
+      {
+        "path": "production/renders/revision-0/production/run-RIcXFI/pass-2/neutral-review/quarter.png",
+        "sha256": "3c27205176f92779f5ab0f47f64b3845fe0b4e540a1d52bc3fd07b232020dd3f",
+        "bytes": 104774
+      },
+      {
+        "path": "production/renders/revision-0/production/run-RIcXFI/pass-2/neutral-review/profile.png",
+        "sha256": "ae4db7b293c505b37f5c95ee52fa87347bbdd34d7f552ecd26928fa4f9597473",
+        "bytes": 96338
+      },
+      {
+        "path": "production/revision-0/source/searam-ciws-public-download.blend",
+        "sha256": "64a074514882ddc0883f27e03506313e7ffd0487f2d57e68668c4989e808c5af",
+        "bytes": 590420
+      },
+      {
+        "path": "production/revision-0/source/searam-ciws-public-download.glb",
+        "sha256": "1a747402180ec1431be1f438be2179866a9a8bad1cf66472b76dc5773d30e36d",
+        "bytes": 870184
+      },
+      {
+        "path": "verification/neutral-glb-equivalence.json",
+        "sha256": "a33f0ecd27188da0680fe1fdc6513d2451e4e9054a853b50f5e228be0477e3aa",
+        "bytes": 342
+      },
+      {
+        "path": "review/confirmed.png",
+        "sha256": "3c27205176f92779f5ab0f47f64b3845fe0b4e540a1d52bc3fd07b232020dd3f",
+        "bytes": 104774
+      }
+    ]
+  },
+  "inputs": {
+    "references": [
+      {
+        "uri": "https://www.dvidshub.net/image/2773108/160804-n-ze250-040",
+        "sha256": "e1c342ae738ae74f0d77db979c7c7b1e7dc7ea4b426e24cce784549c5fc682be",
+        "author": "Weston Jones, U.S. Navy",
+        "license": "DVIDS public domain",
+        "role": "Exterior styling reference"
+      },
+      {
+        "uri": "https://www.dvidshub.net/image/2440247/uss-porter-operations",
+        "sha256": "ce56b10ec1a5587493de23760319cfada090cd4d4bc668956465ce354f067551",
+        "author": "Laura Adams, U.S. Navy",
+        "license": "DVIDS public domain",
+        "role": "Supplementary exterior styling reference"
+      }
+    ]
+  },
+  "outcome": {
+    "status": "approved",
+    "approvedBy": "George",
+    "decidedAt": "2026-12-11T04:21:40.209Z"
+  },
+  "notes": [
+    "Public release as CC0 1.0.",
+    "Standalone exterior game prop in its neutral pose.",
+    "The downloadable Blender and GLB export preserve the r7 visual hierarchy and applied textures."
+  ],
+  "authority": {
+    "approvalGranted": false,
+    "notice": "An attempt record archives review evidence. It never grants or implies human, source, production, promotion, integration, or game-readiness approval."
+  }
+}
