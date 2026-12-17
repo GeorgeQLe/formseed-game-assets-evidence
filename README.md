@@ -21,6 +21,9 @@ attempts/<assetId>/<jobId>/r<revision>-<gate>/
   *.labeled.png      # provenance-labeled review sheet
 ```
 
-Binaries are stored with Git LFS. Verify any file against the sha256 in its
-`manifest.json`. An archived attempt is evidence only; it never grants or
+Binaries archived before 30 November 2026 are in Git LFS and listed one by one
+in `.gitattributes`; clone with Git LFS to fetch them. Newer binaries are
+ordinary Git files, and no new file goes to LFS
+([ADR 0035](https://github.com/GeorgeQLe/formseed-game-assets/blob/main/docs/decisions/0035-no-new-git-lfs.md)).
+Verify any file against the sha256 in its `manifest.json`. An archived attempt is evidence only; it never grants or
 implies approval, promotion or integration.
