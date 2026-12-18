@@ -1,0 +1,31 @@
+{
+  "assetId": "cromwell-vii-clean-source",
+  "displayName": "Cromwell VII clean pre-scar source",
+  "jobId": "5322a1f8-635d-416a-850f-0604e998f352",
+  "branchId": "main",
+  "revision": 4,
+  "checkpoint": {
+    "id": "6975e23d-1ff2-4c0f-96d7-29d447b5a0a6",
+    "revision": 4,
+    "contentHash": "52b5b675965789eeb2be580eef95370b9e212cd728ba555b274c744b514e95e7",
+    "contentHashMeaning": "plain sha256 of the .blend file (checked against the backup's per-file sha256 list)"
+  },
+  "approval": {
+    "record": "GeorgeQLe/formseed-game-assets catalog/accepted-handoffs/cromwell-battle-scarred/omega-war/1.0.0/source-preservation.json sourceCheckpoint (copy in the battle-scarred folder's approval/)",
+    "role": "clean source the approved battle-scarred r4 was built from"
+  },
+  "files": [
+    {
+      "repoPath": "source/c646c34c-431b-4c10-a82c-89f47f4313e8.blend",
+      "originalPath": "/Users/georgele/Developer/Projects/tools/dev/formseed/.formseed3d/staging/5322a1f8-635d-416a-850f-0604e998f352/main/checkpoints/c646c34c-431b-4c10-a82c-89f47f4313e8.blend",
+      "originalArchivedIn": "GeorgeQLe/formseed-backups release formseed3d-staging-2026-11b (staging folders removed from this Mac 2026-12-12)",
+      "bytesCopiedFrom": "/Users/georgele/FormSeed3D/projects/uk-cromwell-family/deliverables/cromwell-parts-r11/cromwell-parts-r11.blend",
+      "bytesCopiedFromNote": "byte-identical copy (same sha256); George Le approved using it 2026-12-18",
+      "sha256": "52b5b675965789eeb2be580eef95370b9e212cd728ba555b274c744b514e95e7",
+      "recordedIn": "source-preservation.json sourceCheckpoint.contentHash",
+      "bytes": 291719,
+      "matchedRecordedHash": true
+    }
+  ],
+  "copyMethod": "byte copy (cp -p); no .blend opened or re-saved"
+}

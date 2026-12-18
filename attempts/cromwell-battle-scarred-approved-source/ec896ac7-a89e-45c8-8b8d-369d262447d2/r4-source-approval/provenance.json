@@ -1,0 +1,54 @@
+{
+  "assetId": "cromwell-battle-scarred-approved-source",
+  "displayName": "Cromwell VII battle-scarred 1.0.0",
+  "jobId": "ec896ac7-a89e-45c8-8b8d-369d262447d2",
+  "branchId": "main",
+  "revision": 4,
+  "approval": {
+    "by": "George Le",
+    "at": "2026-11-11T16:21:23.536Z",
+    "status": "committed",
+    "record": "GeorgeQLe/formseed-game-assets catalog/accepted-handoffs/cromwell-battle-scarred/omega-war/1.0.0/producer-receipts.json (copy in approval/)"
+  },
+  "checkpoint": {
+    "id": "da71630f-7bc8-46be-96f5-908c3d484704",
+    "revision": 4,
+    "originalPath": "/Users/georgele/FormSeed3D/.formseed3d/staging/ec896ac7-a89e-45c8-8b8d-369d262447d2/main/checkpoints/7501a12f-2271-482c-95d4-f8ef844dc698.blend",
+    "sha256": "4b014989adb020c459da529f2687eb02d4b1eae8b3967a50ac00d191134bdb25",
+    "bytes": 398172,
+    "status": "archived",
+    "repoPath": "source/checkpoint/7501a12f-2271-482c-95d4-f8ef844dc698.blend",
+    "matchedRecordedHash": true,
+    "extractedFrom": "GeorgeQLe/formseed-backups release formseed3d-wip-2026-12-01, formseed-wip-checkpoints-11.zip (zip sha256 5074048f164ccb39574bd84b08ae6d1a689c7ff6a6f35072f46559396dd4bc7b, matches the release SHA256SUMS.txt)",
+    "recordedIn": "FormSeed coordinator job record (job.main.checkpoint / canonicalCheckpoint) and formseed-wip-index.json"
+  },
+  "files": [
+    {
+      "repoPath": "source/cromwell-battle-scarred-cosmetic-20261111.blend",
+      "originalPath": "/Users/georgele/FormSeed3D/exports/cromwell-battle-scarred-cosmetic-20261111/revision-4/source/cromwell-battle-scarred-cosmetic-20261111.blend",
+      "sha256": "83683a6ca5ba8f2b0185a7a390abb3525a19991bd81657b02f2d7d889107aa6d",
+      "recordedIn": "production/formseed3d-asset.json hashes",
+      "bytes": 398832,
+      "matchedRecordedHash": true
+    },
+    {
+      "repoPath": "source/cromwell-battle-scarred-cosmetic-20261111.glb",
+      "originalPath": "/Users/georgele/FormSeed3D/exports/cromwell-battle-scarred-cosmetic-20261111/revision-4/source/cromwell-battle-scarred-cosmetic-20261111.glb",
+      "sha256": "15219af2198f91f3a69522230f0eb73644d02bc736818e7defbe0203c8bad2fb",
+      "recordedIn": "production/formseed3d-asset.json hashes; identical to CromwellCanonicalv1-0.glb",
+      "bytes": 1840984,
+      "matchedRecordedHash": true
+    },
+    {
+      "repoPath": "production/formseed3d-asset.json",
+      "originalPath": "/Users/georgele/FormSeed3D/exports/cromwell-battle-scarred-cosmetic-20261111/formseed3d-asset.json",
+      "sha256": "1f7bb15c584c5b7bd7593f931bc1abd0a94afff86c9f2c0d04ec9331752bf583",
+      "recordedIn": "approval.manifestHash; byte-identical to the approved staging manifest (GeorgeQLe/formseed-backups release formseed3d-staging-2026-11b (staging folders removed from this Mac 2026-12-12))",
+      "bytes": 8067,
+      "matchedRecordedHash": true
+    }
+  ],
+  "sourceReviewGlbSha256": "abd3d6472f8245b4620baf25d050511175d6b22422cd1818de8acd672351d983",
+  "builtFrom": "attempts/cromwell-vii-clean-source/5322a1f8-635d-416a-850f-0604e998f352/r4",
+  "copyMethod": "byte copy (cp -p); no .blend opened or re-saved"
+}
