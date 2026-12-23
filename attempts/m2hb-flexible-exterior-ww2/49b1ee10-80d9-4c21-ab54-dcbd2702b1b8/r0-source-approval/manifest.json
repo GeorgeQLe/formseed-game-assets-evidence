@@ -1,0 +1,139 @@
+{
+  "recordType": "attempt-record",
+  "schemaVersion": "1.0.0",
+  "license": "CC0-1.0",
+  "assetId": "m2hb-flexible-exterior-ww2",
+  "project": "omega-war",
+  "producer": {
+    "kind": "formseed3d",
+    "buildVersion": "0.2.0+codex.20261222202121"
+  },
+  "job": {
+    "jobId": "49b1ee10-80d9-4c21-ab54-dcbd2702b1b8",
+    "revision": 0,
+    "checkpointSha256": "f31c93232415a8f5c4de7afa950e3afc755cbb575495f29045d7476ecff6afc6"
+  },
+  "gate": "source-approval",
+  "evidence": {
+    "renderHash": "0ae0f08d36b035e4cda6eab8feeb2ec596ff3434d4e525c235ca5baf3ec6836c",
+    "dimensionReportHash": "e6ac7b8a54a88e31f50af51999d0b0795fd93fbdb78c0907a56f72bce3daef22",
+    "labeledSheet": {
+      "path": "review/confirmed.png",
+      "sha256": "25bda6a8c2f186fed047991fc9f0b430663f1a06f22706a23d99e9c0d817796b",
+      "bytes": 452480
+    },
+    "files": [
+      {
+        "path": "approval/human-source-approval.json",
+        "sha256": "1868a4458f61f54a8343499f97b6d241a0a1fee7f95330830108fb2cf4a91b9d",
+        "bytes": 1765
+      },
+      {
+        "path": "approval/source-completion.json",
+        "sha256": "a7e64222a10517d2e24df95278598a56dff7973ad2db697a3d80f191689336f5",
+        "bytes": 293
+      },
+      {
+        "path": "production/formseed3d-asset.json",
+        "sha256": "1a809d589192d0140f78064ddfa2d92586ec5726ce0cdb502812ee033dba130d",
+        "bytes": 7337
+      },
+      {
+        "path": "source/review.glb",
+        "sha256": "55f7147fe9238c8c6ff15620e4b1b65633ca5db5fbc36ed579291ed078910caa",
+        "bytes": 250944
+      },
+      {
+        "path": "renders/contact-sheet.png",
+        "sha256": "09fb3fb4d4fa3421e51a6f0b47d7c324c4551f9e1bfd6770601fd51f13236bd3",
+        "bytes": 1011748
+      },
+      {
+        "path": "renders/gun-review/front.png",
+        "sha256": "2d9c51bb2dc9d9a6219ff63a2259e1f289751f15c502cbb776a1db11528f6561",
+        "bytes": 135718
+      },
+      {
+        "path": "renders/gun-review/right.png",
+        "sha256": "267fa30d27e937166a4c0718aa89ef31760aa486c83275dd6d938dfcf23a2b9e",
+        "bytes": 142548
+      },
+      {
+        "path": "renders/gun-review/rear.png",
+        "sha256": "1ad5903164732d12e449e669eb7190526421d106410278e37b9e56af9a2f3229",
+        "bytes": 135572
+      },
+      {
+        "path": "renders/gun-review/left.png",
+        "sha256": "74b6fee692de903015668bdf86d706c49039104809c57c37a17ca0fc6c255111",
+        "bytes": 142383
+      },
+      {
+        "path": "renders/gun-review/top.png",
+        "sha256": "cd85b84a9f3bac8f207b4854544a4316ffc3f0ade8a170f546454a37d50d1486",
+        "bytes": 141120
+      },
+      {
+        "path": "renders/gun-review/underside.png",
+        "sha256": "beeebaa21b13f507fe6de0b733177c3999bf5007e74fe5ffb8107576088ec1e7",
+        "bytes": 141456
+      },
+      {
+        "path": "renders/gun-review/three-quarter.png",
+        "sha256": "b9f9bcdfa1e8e3fc9d9314f979cf45077379e70be8148199f8449f19e28ecaa5",
+        "bytes": 151880
+      },
+      {
+        "path": "source/m2hb-ww2-lod1.glb",
+        "sha256": "5072df85eaa7425dbb1c64f6188497d92612a0108b973aaa09bb95f806f199c7",
+        "bytes": 117492
+      },
+      {
+        "path": "source/m2hb-ww2-lod2.glb",
+        "sha256": "20abf85c20770756aaf5aa1745c11750a6b5e287a744486ec70a9428b8a1eeee",
+        "bytes": 31088
+      },
+      {
+        "path": "review/confirmed.png",
+        "sha256": "25bda6a8c2f186fed047991fc9f0b430663f1a06f22706a23d99e9c0d817796b",
+        "bytes": 452480
+      }
+    ]
+  },
+  "inputs": {
+    "briefSha256": "045a8679de8fc7ada84be713aad140515886be41fadf5f274ad1ae3d8972e6c9",
+    "dimensionSpecificationSha256": "aec46d4474563d5fe298c4876319b940b971c6a25c6aa7456fc826b7adbd6848",
+    "references": [
+      {
+        "uri": "https://www.maritime.org/doc/pdf/tm-9-1225-50cal-mg-oct-1944.pdf",
+        "sha256": "0a47742759890c5e8a64d1903dbcfd27ae8c90cdcf2b485927e069942eb813ae",
+        "author": "US Army",
+        "license": "US Government work per project records. Reference only.",
+        "role": "US Army, TM 9-1225, October 1944. p.18 (3) length of gun. Figs 6, 13, 30–31, 74–75, 86–88, 92 and §§45i, 48i control profile, rear, sight and opening layout."
+      },
+      {
+        "uri": "https://www.bits.de/NRANEU/others/amd-us-archive/FM23-65C2%2802%29.pdf",
+        "sha256": "ad9639103f2b490537c4cd323eb3a89638b67d27530f611809b35af03674ee87",
+        "author": "US Army",
+        "license": "US Government work per project records. Reference only.",
+        "role": "US Army, FM 23-65, 1991 with Change 2. Fig. 2-7, secondary width scale only."
+      }
+    ]
+  },
+  "outcome": {
+    "status": "approved",
+    "approvedBy": "George Le",
+    "decidedAt": "2026-12-23T13:46:09.982Z"
+  },
+  "notes": [
+    "Gun artwork only. FormSeed validation passed without findings or waivers. The mounted assembly and vehicles are outside this approval.",
+    "Overall length 65.13 inches is printed. Other proportions are estimates. The earlier exterior used landmarks from the annotated TM 9-1225 side illustration. No reference scans or photographs are included.",
+    "Both reductions matched the approved bytes on replay with the exact service GLB and historical proxy geometry. Their internal parent fields retain the historical meshes.",
+    "The completion record is a public extract. Only the local manifestPath is omitted. The original receipt and checkpoint Blend remain private.",
+    "The labeled sheet is the unchanged three-level sheet reviewed at approval. The individual views omit PNG text metadata. Original view hashes remain in the producer manifest."
+  ],
+  "authority": {
+    "approvalGranted": false,
+    "notice": "An attempt record archives review evidence. It never grants or implies human, source, production, promotion, integration, or game-readiness approval."
+  }
+}
