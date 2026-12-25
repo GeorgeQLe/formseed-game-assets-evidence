@@ -1,0 +1,35 @@
+{
+  "assetId": "uk-cromwell-vi-cs-approved-source",
+  "displayName": "Cromwell VI CS r118",
+  "revision": 118,
+  "approval": {
+    "record": "GeorgeQLe/omega-war-redux public/assets/formseed/uk-cromwell-vi-cs/1.0.0/delivery-receipt.json (source.revision 118)",
+    "note": "Runtime receipt records the reviewed Blender source and interchange GLB hashes; no FormSeed job id is recorded."
+  },
+  "files": [
+    {
+      "repoPath": "source/cromwell-vi-cs-m2.glb",
+      "role": "interchange GLB (M2 roof display)",
+      "originalPath": "/Users/georgele/Developer/Projects/tools/dev/formseed-game-assets/apps/review-site/public/accepted/uk-cromwell-vi-cs/1.0.0/cromwell-vi-cs-m2.glb",
+      "sha256": "536646c7e6c4e3ae771d6bd1228e145e03b32626bfa4e214431b6b9f5c5d617e",
+      "bytes": 7079624,
+      "recordedIn": "GeorgeQLe/omega-war-redux public/assets/formseed/uk-cromwell-vi-cs/1.0.0/delivery-receipt.json (source.revision 118) source.interchangeSha256",
+      "matchedRecordedHash": true
+    }
+  ],
+  "missing": [
+    {
+      "role": "reviewed Blender source",
+      "sha256": "b901e09f1d25db6dc8a45d02d3c0073326669a2a7974f5cc08a8b33dec0332e0",
+      "recordedIn": "GeorgeQLe/omega-war-redux public/assets/formseed/uk-cromwell-vi-cs/1.0.0/delivery-receipt.json (source.revision 118) source.reviewedBlenderSha256",
+      "status": "not found (2026-12-18)",
+      "searched": [
+        "every .blend under ~/Developer, ~/Desktop, ~/Downloads, ~/Documents (incl. Codex) on George Le's Mac",
+        "/Volumes/T9-Backup and /Volumes/T9-Backup-Developer",
+        "per-file hash lists of all GeorgeQLe/formseed-backups staging releases and the formseed3d-wip-2026-12-01 index"
+      ],
+      "decision": "George Le chose to archive the interchange GLB only."
+    }
+  ],
+  "copyMethod": "byte copy (cp -p)"
+}
