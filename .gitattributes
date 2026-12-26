@@ -1,6 +1,18 @@
-# Git LFS takes no new files (formseed-game-assets ADR 0035). These files were
-# committed to LFS before that decision and stay there unchanged; new evidence
-# binaries are ordinary Git files. Never add a path here.
+# Keep all existing LFS pointers readable under ADR 0035. New evidence is ordinary Git content.
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/renders/revision-9/production/run-JcaHci/pass-2/ahmstorf-portal-measurements/north-portal.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/renders/revision-9/production/run-JcaHci/pass-2/ahmstorf-portal-measurements/shelter-plan.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/renders/revision-9/production/run-JcaHci/pass-2/ahmstorf-portal-measurements/south-portal.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/renders/revision-9/production/run-JcaHci/pass-2/ahmstorf-yard-qualification/north-approach.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/renders/revision-9/production/run-JcaHci/pass-2/ahmstorf-yard-qualification/overhead.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/renders/revision-9/production/run-JcaHci/pass-2/ahmstorf-yard-qualification/south-approach.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/renders/revision-9/production/run-JcaHci/pass-2/ahmstorf-yard-qualification/south-yard-gameplay.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/revision-9/source/ahmstorf-concrete-vehicle-shelter.blend filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/production/revision-9/source/ahmstorf-concrete-vehicle-shelter.glb filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/review/confirmed.png filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/review/inspected-shelter.glb filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/source/approved.blend filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/source/checkpoint.blend filter=lfs diff=lfs merge=lfs -text
+attempts/ahmstorf-concrete-vehicle-shelter/daec4305-f792-4aa5-8618-4c4f0c7703c5/r9-source-approval/source/review.glb filter=lfs diff=lfs merge=lfs -text
 attempts/bmp1-73mm-flight-rocket/2281ac91-d237-4f2a-82dd-6e26cd4ca1e1/r4-source-approval/renders/left.png filter=lfs diff=lfs merge=lfs -text
 attempts/bmp1-73mm-flight-rocket/2281ac91-d237-4f2a-82dd-6e26cd4ca1e1/r4-source-approval/renders/nose.png filter=lfs diff=lfs merge=lfs -text
 attempts/bmp1-73mm-flight-rocket/2281ac91-d237-4f2a-82dd-6e26cd4ca1e1/r4-source-approval/renders/oblique.png filter=lfs diff=lfs merge=lfs -text
